@@ -8,12 +8,11 @@ Built project-by-project: create a project, add your own business profile and ma
 
 ## Live Deployment
 
-The hosted version runs the full application against a shared database pre-populated with a working demo dataset, so every feature — repository browsing, AI analysis, trends, the dashboard, the insights chatbot, and content generation — is usable immediately without any setup or login.
+The hosted version runs the full application against a shared database pre-populated with a working demo dataset, so every feature — repository browsing, AI analysis, trends, the dashboard, the insights chatbot, and content generation — is usable immediately without any setup or login [here.](https://google-maps-competitor-update.onrender.com)
 
 Live scraping is intentionally **not** triggerable from the hosted site. A real, interactive Google Maps scraping session (with a visible browser window and manual CAPTCHA-solving support) cannot run inside a headless cloud container. In brief: live scraping must never be the only way to evaluate the system.
 
 The scraping logs page on the hosted site shows real results from live scraping runs already performed against real, publicly findable businesses, as direct evidence the scraper works end-to-end.
-
 ---
 
 ## Core Features
